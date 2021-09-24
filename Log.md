@@ -10,10 +10,12 @@ Dette blev gjort ved at udarbejde en brainstorm, se evt. billede på discord ‘
 Fik adgang til beer-machine. Simon, Jeppe, Nicolaj og Valon fik sig forbundet til maskinen og fik kendskab til simulationen.
 
 # Session: 4
-Dato:
-Tilstedeværende:
-Vejledermøde:
+Dato: 24.09.2021
+Tilstedeværende: Alle
+Vejledermøde: Afholdt
 Agenda:
+
+Vi fik afklaret vores spørgsmål med vejleder og hun gav relativt gode svar på disse, tjek noter fra mødet for at se disse. Simon og Fugl diskuterede hvordan klienten rent praktisk skal fungere og forbinde til serveren. Vi fik arbejdet yderligere på vores projektforslag.
 
 # Session: 5
 Dato:
