@@ -21,4 +21,5 @@ Vi fik afklaret vores spørgsmål med vejleder og hun gav relativt gode svar på
 Dato: 01.10.2021  
 Tilstedeværende: Alle  
 Vejledermøde: Afholdt  
+
 Agenda: Det var denne dag vi skulle aflevere vores project proposal til de andre grupper og vi har også modtaget deres. Til mødet blev der snakket lidt om man skulle lave en løsning i Javascript til klient og Java til backend.
