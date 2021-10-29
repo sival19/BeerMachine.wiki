@@ -43,4 +43,4 @@ Agenda: Vi fik kigget vores lektier igennem og afleveret project proposal inden 
 Dato: 29.10.2021  
 Tilstedeværende: Alle  
 Vejledermøde: Afholdt  
-Agenda: Der skulle laves en "semester evaluation" hvor vi skulle skrive ned hvad der har været godt og dårligt ved dette semester. Vi var meget enige om dette og trak lod om at Valon deltager til mødet d. 1 november på Zoom. Vi er begyndt at kigge på diverse ting der skal laves af brugsmønstre, use cases, diagrammer
+Agenda: Der skulle laves en "semester evaluation" hvor vi skulle skrive ned hvad der har været godt og dårligt ved dette semester. Vi var meget enige om dette og trak lod om at Valon deltager til mødet d. 1 november på Zoom. Vi er begyndt at kigge på diverse ting der skal laves af brugsmønstre, use cases, diagrammer. Der er blevet tilføjet en del ting på vores backlog som vi skal have lavet til næste sprint.
