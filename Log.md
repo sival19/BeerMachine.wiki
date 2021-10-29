@@ -32,3 +32,17 @@ Vejledermøde: Aflyst
 Agenda: 
 
 Vi fik reviews tilbage fra gruppe 6 og 2. Det fra gruppe 6 er udmærket, men Lines gruppe(2), er helt blæst. Vi har fået 4 dokumenter fra dem og kun 2 i deres gruppe har lavet reviews på vores projektforslag. Vi er begyndt at lave videre på dokumentet ud fra reviews, så vi alle har fået lidt lektier for til næste gang. Jeppe havde tekniske problemer og hele dagen har bare været mærkelig for hele gruppen.
+
+# Session: 7  
+Dato: 15.10.2021  
+Tilstedeværende: Alle (-Nikolaj)  
+Vejledermøde: Aflyst  
+Agenda: Vi fik kigget vores lektier igennem og afleveret project proposal.  
+
+##Efterårsferie
+
+# Session: 8  
+Dato: 29.10.2021  
+Tilstedeværende: Alle  
+Vejledermøde: Afholdt  
+Agenda: Der skulle laves en "semester evaluation" hvor vi skulle skrive ned hvad der har været godt og dårligt ved dette semester. Vi var meget enige om dette og trak lod om at Valon deltager til mødet d. 1 november på Zoom. Vi er begyndt at kigge på diverse ting der skal laves af brugsmønstre, use cases, diagrammer
