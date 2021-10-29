@@ -37,9 +37,7 @@ Vi fik reviews tilbage fra gruppe 6 og 2. Det fra gruppe 6 er udmærket, men Lin
 Dato: 15.10.2021  
 Tilstedeværende: Alle (-Nikolaj)  
 Vejledermøde: Aflyst  
-Agenda: Vi fik kigget vores lektier igennem og afleveret project proposal.  
-
-##Efterårsferie
+Agenda: Vi fik kigget vores lektier igennem og afleveret project proposal inden efterårsferien, så intet møde næste uge.  
 
 # Session: 8  
 Dato: 29.10.2021  
