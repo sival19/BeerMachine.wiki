@@ -44,3 +44,9 @@ Dato: 29.10.2021
 Tilstedeværende: Alle  
 Vejledermøde: Afholdt  
 Agenda: Der skulle laves en "semester evaluation" hvor vi skulle skrive ned hvad der har været godt og dårligt ved dette semester. Vi var meget enige om dette og trak lod om at Valon deltager til mødet d. 1 november på Zoom. Vi er begyndt at kigge på diverse ting der skal laves af brugsmønstre, use cases, diagrammer. Der er blevet tilføjet en del ting på vores backlog som vi skal have lavet til næste sprint.
+
+# Session: 9  
+Dato: 05.11.2021  
+Tilstedeværende: Alle  
+Vejledermøde: Afholdt  
+Agenda: Vi fik næsten stillet alle vores spørgsmål og vi er kommet på endnu flere. Parisha har bekræftet at vi kun bliver bedømt på rapporten og vi skal skrive hvem der laver hvor meget i hvert afsnit i procent. Vi fik udarbejdet endnu en usecase diagram på "Start produktion" samt en kontrakt hertil. Vi fik inddelt vores usecases i MoSCoW.
