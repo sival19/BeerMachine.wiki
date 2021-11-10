@@ -50,3 +50,9 @@ Dato: 05.11.2021
 Tilstedeværende: Alle  
 Vejledermøde: Afholdt  
 Agenda: Vi fik næsten stillet alle vores spørgsmål og vi er kommet på endnu flere. Parisha har bekræftet at vi kun bliver bedømt på rapporten og vi skal skrive hvem der laver hvor meget i hvert afsnit i procent. Vi fik udarbejdet endnu en usecase diagram på "Start produktion" samt en kontrakt hertil. Vi fik inddelt vores usecases i MoSCoW.
+
+# Session: 10  
+Dato: 10.11.2021  
+Tilstedeværende: Alle  
+Vejledermøde: Ingen  
+Agenda: Vi havde fri fra CPS og derfor aftalte vi i gruppen at mødes online fra klokken 10 og arbejde på UML og Laravel. Vi fik startet på et UML diagram til Laravel og vi kom så langt vi kunne, med enkelte ting der stadig mangler. Vi er kommet på gode spørgsmål om temperatur til vejleder.
