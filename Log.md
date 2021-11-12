@@ -56,3 +56,9 @@ Dato: 10.11.2021
 Tilstedeværende: Alle  
 Vejledermøde: Ingen  
 Agenda: Vi havde fri fra CPS og derfor aftalte vi i gruppen at mødes online fra klokken 10 og arbejde på UML og Laravel. Vi fik startet på et UML diagram til Laravel og vi kom så langt vi kunne, med enkelte ting der stadig mangler. Vi er kommet på gode spørgsmål om temperatur til vejleder.
+
+# Session: 11  
+Dato: 12.11.2021  
+Tilstedeværende: Alle (Vejleder på Zoom)  
+Vejledermøde: Afholdt
+Agenda: Vejleder er kommet med en ny struktur på rapport som vi skal bruge, hvor vi skal inddele gruppens medlemmer ind i 4 chapters og angive hvor mange procenter vi hver især udgør. Alle medlemmer skal bidrage til alle chapters.
