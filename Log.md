@@ -61,4 +61,4 @@ Agenda: Vi havde fri fra CPS og derfor aftalte vi i gruppen at mødes online fra
 Dato: 12.11.2021  
 Tilstedeværende: Alle (Vejleder på Zoom)  
 Vejledermøde: Afholdt
-Agenda: Vejleder er kommet med en ny struktur på rapport som vi skal bruge, hvor vi skal inddele gruppens medlemmer ind i 4 chapters og angive hvor mange procenter vi hver især udgør. Alle medlemmer skal bidrage til alle chapters.
+Agenda: Vejleder er kommet med en ny struktur på rapporten som vi skal bruge, hvor vi skal inddele gruppens medlemmer ind i 4 chapters og angive hvor mange procenter vi hver især udgør. Alle medlemmer skal bidrage til alle chapters. Vi er begyndt at sætte koden op, hvor vi har både frontend og backend i samme Github repository. Begge dele af koden skulle gerne være virke på alle vores computere efterhånden. 
