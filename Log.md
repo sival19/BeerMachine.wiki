@@ -62,3 +62,9 @@ Dato: 12.11.2021
 Tilstedeværende: Alle (Vejleder på Zoom)  
 Vejledermøde: Afholdt
 Agenda: Vejleder er kommet med en ny struktur på rapporten som vi skal bruge, hvor vi skal inddele gruppens medlemmer ind i 4 chapters og angive hvor mange procenter vi hver især udgør. Alle medlemmer skal bidrage til alle chapters. Vi er begyndt at sætte koden op, hvor vi har både frontend og backend i samme Github repository. Begge dele af koden skulle gerne være virke på alle vores computere efterhånden. 
+
+# Session: 12  
+Dato: 19.11.2021  
+Tilstedeværende: Alle  
+Vejledermøde: Aflyst  
+Agenda: Vi aflyste mødet med vejleder da vi ikke følte vi havde nogen spørgsmål og bare ville i gang med at få noget kode til at virke. Vi fik Java OPCUA clienten til at subscribe til flere events på en gang og skrive det ud i frontend. 
