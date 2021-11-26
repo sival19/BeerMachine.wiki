@@ -68,3 +68,9 @@ Dato: 19.11.2021
 Tilstedeværende: Alle  
 Vejledermøde: Aflyst  
 Agenda: Vi aflyste mødet med vejleder da vi ikke følte vi havde nogen spørgsmål og bare ville i gang med at få noget kode til at virke. Vi fik Java OPCUA clienten til at subscribe til flere events på en gang og skrive det ud i frontend. 
+
+# Session: 13  
+Dato: 26.11.2021  
+Tilstedeværende: Alle undtagen Simonas  
+Vejledermøde: Aflyst  
+Agenda: Vejleder mødet blev aflyst, men vi fik bestilt tid ved maskinen for at vi kunne køre en masse af vores tests til error-function. Efter en del udfordringer lykkedes det Jeppe og Valon at køre en masse tests, mens Nicolaj og Simon udviklere videre på Frontend.
