@@ -74,3 +74,9 @@ Dato: 26.11.2021
 Tilstedeværende: Alle undtagen Simonas  
 Vejledermøde: Aflyst  
 Agenda: Vejleder mødet blev aflyst, men vi fik bestilt tid ved maskinen for at vi kunne køre en masse af vores tests til error-function. Efter en del udfordringer lykkedes det Jeppe og Valon at køre en masse tests, mens Nicolaj og Simon udviklere videre på Frontend.
+
+# Session: 14  
+Dato: 03.12.2021  
+Tilstedeværende: Alle  
+Vejledermøde: Afholdt  
+Agenda: Vi startede med et møde hvor vejleder var på fra Zoom, der blev vist hvor langt vi er nået med produktet og vi fik afvide at rapporten skal afleveres senest d. 30 december. Vi kom hurtigt i gang med arbejdet og vi fik nok lavet virkelig meget, på både frontend og backend. Jeppe fik lavet så backend gemmer productions automatisk når den er færdig med at køre og Simonas fik også meget til at virke som jeg ikke kan huske lige nu. På frontend blev der tilføjet knapper og "kørende produktion" til startProductionView. Der blev også lavet en navigation menu. Nicolaj nåede ikke mødet, men kom som en overraskelse lidt senere, hvor vi også fik hans computer sat op, så projektet kører.
