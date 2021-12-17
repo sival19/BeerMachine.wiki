@@ -86,3 +86,9 @@ Dato: 10.12.2021
 Tilstedeværende: Alle undtagen Simon(Umbraco) 
 Vejledermøde: Afholdt  
 Agenda: Gruppen fremlagde projektet for vejleder og fik noget feedback på hvordan vi kan forbedre produktet.
+
+# Session: 16  
+Dato: 17.12.2021  
+Tilstedeværende: Alle 
+Vejledermøde: Afholdt  
+Agenda: Mødet med vejleder blev holdt på Zoom og de fleste af os blev derfor hjemme og arbejdede. Jeppe fik lavet det fedeste sekvensdigram. Simon, Nicolaj og Valon fik skrevet mere på rapporten. Fugl havde problemer med at få projektet til at køre fordi Simon havde gjort Pusher "test-venligt" og vidste derfor ikke hvordan man slog det fra. Fik langt om længe lidt Unit Test til at virke.
